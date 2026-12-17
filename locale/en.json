@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitHub search button",
+    "description": "A small \"github search\" chip at the sidebar foot: type a keyword and it opens a new session, names it \"github搜索-<keyword>\", and sends \"在github上搜索【<keyword>】，并说明该项目\" for you."
+  }
+}
