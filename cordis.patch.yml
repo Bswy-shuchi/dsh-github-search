@@ -1,0 +1,4 @@
+- insert:
+    - id: github-search
+      name: '@local/dsh-github-search'
+      config: {}
