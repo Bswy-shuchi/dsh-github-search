@@ -1,0 +1,46 @@
+{
+  "name": "@bswy-shuchi/dsh-github-search",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Sidebar 'github search' small button: After entering a keyword, it automatically opens a new session, names it, and sends the GitHub search command.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "client.js",
+    "cordis.patch.yml",
+    "DESIGN.md",
+    "icon.svg",
+    "index.js",
+    "package.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "dsh-plugin"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bswy-shuchi/dsh-github-search.git"
+  },
+  "homepage": "https://github.com/bswy-shuchi/dsh-github-search#readme",
+  "bugs": {
+    "url": "https://github.com/bswy-shuchi/dsh-github-search/issues"
+  }
+}
