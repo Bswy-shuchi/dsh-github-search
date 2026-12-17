@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitHub 搜索按钮",
+    "description": "侧栏底部的「github search」小按键：输入关键词即自动新开一个会话，命名为「github搜索-关键词」，并把「在github上搜索【关键词】，并说明该项目」发出去。省掉每次手写一遍指令。"
+  }
+}
